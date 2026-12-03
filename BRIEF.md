@@ -11,12 +11,12 @@
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 # BRIEF — Baseline Rights, Intent, & Explanation File
-**Spec Version:** BRIEF-1.0  
 **Project:** Network-Doculogue  
+**Document Revision:** [`6c102ef923bc`](https://github.com/Nostalgintosh/Network-Doculogue/tree/6c102ef923bce6fd962e896d839c01a2efb72e06)  
 **Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
-**Governing Legal Text:** See `/licenses/` directory
+**Governing Legal Text:** [Repository notice](https://github.com/Nostalgintosh/Network-Doculogue/blob/6c102ef923bce6fd962e896d839c01a2efb72e06/LICENSE) | [MIT](https://github.com/Nostalgintosh/Network-Doculogue/blob/6c102ef923bce6fd962e896d839c01a2efb72e06/licenses/MIT.txt) | [Apache-2.0](https://github.com/Nostalgintosh/Network-Doculogue/blob/6c102ef923bce6fd962e896d839c01a2efb72e06/licenses/APACHE-2.0.txt) | [GPL-3.0-only](https://github.com/Nostalgintosh/Network-Doculogue/blob/6c102ef923bce6fd962e896d839c01a2efb72e06/licenses/GPL-3.0.txt)
 
 ---
 
