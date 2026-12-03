@@ -1,4 +1,7 @@
 # Network-Doculogue
+
+[![BRIEF: Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed%20%7C%20Choose%20Track-007EC6?style=flat-square)](./BRIEF.md)
+
 Understanding the fundamentals of Networks and how they work for both personal and busisness
 
 Nowadays securing your network is not a option, is essnital for running a buisness, so much so that even CEOs and C-Suits exeitves need to know security in their network. But to secure their (and yourr network) you'll need to know the fundamentals of Networking wether you are learning for your CompTIA Network+ exam or just starting networking knowing the fundamentals will go a longway.
@@ -6,6 +9,10 @@ Nowadays securing your network is not a option, is essnital for running a buisne
 **Let learn together!**
 
 ## License
+
+> **SOURCE CODE DISCLOSURE NOTICE:**
+> - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
+> - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 This project is multi-licensed under **[MIT / Apache-2.0 / GPL-3.0]** (choose the track that fits your use case).
 
